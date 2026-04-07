@@ -1,0 +1,8 @@
+## Interface: 110200
+## Title: Raid Marker Order
+## Notes: Click 5 raid markers, then send them to raid chat in order.
+## Author: OpenAI
+## Version: 1.0.0
+## SavedVariables: RaidMarkerOrderDB
+
+RaidMarkerOrder.lua
